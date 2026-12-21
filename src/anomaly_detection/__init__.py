@@ -1,0 +1,2 @@
+"""Anomaly detection project package."""
+
